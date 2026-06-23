@@ -1,0 +1,32 @@
+# ── Gizli anahtarlar / ortam değişkenleri ─────────────
+# DİKKAT: .env Gemini API anahtarını içerir — ASLA commit edilmemeli.
+.env
+.env.local
+.env.*.local
+
+# ── Bağımlılıklar ─────────────────────────────────────
+node_modules/
+package-lock.json.bak
+
+# ── Windows servisi (node-windows tarafından üretilir) ─
+# Servis wrapper'ı, exe, xml ve log'lar; makineye özgü, repoya girmemeli.
+daemon/
+
+# ── Loglar ────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+
+# ── Claude Code / yerel araç yapılandırması ───────────
+.claude/
+
+# ── Editör / OS artıkları ─────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.suo
+*.swp
